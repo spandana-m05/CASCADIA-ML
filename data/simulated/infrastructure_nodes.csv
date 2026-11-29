@@ -1,0 +1,19 @@
+node_id,sector,component,vulnerability,backup_available,criticality,rainfall_mm,flood_severity,operating_condition
+ELEC_01,Electricity,Power Substation,0.85,0,0.95,195.75,0.828,0.565
+ELEC_02,Electricity,Power Plant,0.65,1,0.9,115.33,0.632,0.738
+ELEC_03,Electricity,Distribution Grid,0.75,0,0.85,216.06,0.758,0.613
+WATER_01,Water,Water Treatment Plant,0.7,0,0.9,177.37,0.355,0.835
+WATER_02,Water,Water Pumping Station,0.8,1,0.85,32.6,0.971,0.719
+WATER_03,Water,Water Reservoir,0.4,0,0.75,244.15,0.893,0.916
+WATER_04,Water,Water Distribution Network,0.65,0,0.8,192.67,0.778,0.85
+HEALTH_01,Healthcare,General Hospital,0.55,1,1.0,198.66,0.195,0.656
+HEALTH_02,Healthcare,Emergency Hospital,0.6,1,1.0,40.75,0.467,0.916
+HEALTH_03,Healthcare,Medical Center,0.45,0,0.75,118.09,0.044,0.902
+TRANS_01,Transportation,Main Road,0.7,0,0.85,98.99,0.154,0.694
+TRANS_02,Transportation,Emergency Route,0.5,0,0.95,232.42,0.683,0.644
+TRANS_03,Transportation,Bridge,0.8,0,0.8,164.53,0.745,0.841
+COMM_01,Communication,Communication Tower,0.55,1,0.8,207.46,0.968,0.57
+COMM_02,Communication,Network Center,0.6,1,0.85,116.42,0.326,0.6
+FOOD_01,Food,Food Distribution Center,0.5,0,0.7,64.54,0.37,0.504
+SAFETY_01,Public Safety,Emergency Response Center,0.45,1,0.95,143.1,0.47,0.893
+FUEL_01,Fuel,Fuel Storage Facility,0.65,0,0.8,25.32,0.189,0.832
